@@ -1,0 +1,27 @@
+# Model weights (*.pt / *.pth) are tracked via Git LFS (see .gitattributes)
+
+# Training and evaluation outputs
+runs/
+results/
+logs/
+
+# Python / tooling caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Environments and editors
+.venv/
+venv/
+env/
+.conda/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
